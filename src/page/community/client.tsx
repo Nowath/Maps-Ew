@@ -13,7 +13,7 @@ export default function Page() {
     return (
         <div className='w-full h-screen relative'>
             <AddPosts isOpen={AddPost.isOpen} onClose={AddPost.closeModal} />
-            <div className=' fixed bottom-24 right-5 z-50'>
+            <div className=' fixed bottom-28 right-5 z-50'>
                 <Button onPress={AddPost.openModal} isIconOnly color="success" variant='shadow' radius='full' className=' w-14 h-14'><FaPlus color='white' size={20} /></Button>
             </div>
             <div className=' p-4 h-screen pb-40 overflow-auto'>

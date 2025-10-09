@@ -66,8 +66,8 @@ export function BottomBar() {
                             </div>
                         } />
                     </Tabs>
-                    <span className=' text-[12px] text-gray-600 text-center flex justify-center '>เงินหมด สุขภาพพัง ความสัมพันธ์พัง เหล้าทำได้ หมด</span>
                 </div>
+                <div className='px-2'><span className=' text-[12px] text-gray-500 text-center flex justify-center '>เงินหมด สุขภาพพัง ความสัมพันธ์พัง เหล้าทำได้ หมด ดังนั้นเราควรรักสุขภาพเราและดูและความปลอดภัยของตนเอง</span></div>
             </div>
         </>
     )

@@ -24,7 +24,7 @@ export default function Page() {
                     <Image width={36} height={36} className=' object-contain' src="/icon/siren.png" alt="siren" />
                 </Button>
             </div>
-            <div className=' absolute z-10 bottom-22 right-0 w-full flex justify-center items-center'>
+            <div className=' absolute z-10 bottom-26 right-0 w-full flex justify-center items-center'>
                 <div className='w-[90%]'>
                     <Input size='lg'
                     placeholder='กรอกสถานที่ที่คุณต้องการไป'

@@ -34,9 +34,7 @@ export default function RootLayout({
             <div className=" h-full">
               {children}
             </div>
-            <div className=" h-[10%] w-full">
-              <BottomBar />
-            </div>
+            <BottomBar />
           </div>
           <Toaster richColors 
           position="top-right"
