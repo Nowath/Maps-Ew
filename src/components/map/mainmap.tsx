@@ -10,12 +10,15 @@ const myCustomIcon = L.icon({
 });
 
 const redOptions = { color: 'red' }
+const blueOptions = { color: 'blue' }
 
 export function MainMap() {
     const bangkokCenter: [number, number] = [13.7563, 100.5018];
     const RedZone1: [number, number] = [13.7560, 100.500];
     const RedZone2: [number, number] = [13.7580, 100.5012];
     const RedZone3: [number, number] = [13.7550, 100.5030];
+    const Police1: [number, number] = [13.7540, 100.5018];
+    const Police2: [number, number] = [13.7570, 100.5030];
 
     return (
         <>
@@ -37,6 +40,15 @@ export function MainMap() {
                 </Circle>
                 <Circle center={RedZone3} pathOptions={redOptions} radius={70}>
                     <Popup>โซนอันตราย</Popup>
+                </Circle>
+                <Circle center={RedZone3} pathOptions={redOptions} radius={70}>
+                    <Popup>โซนอันตราย</Popup>
+                </Circle>
+                <Circle center={Police1} pathOptions={blueOptions} radius={30}>
+                    <Popup>เขตมีตำรวจ</Popup>
+                </Circle>
+                <Circle center={Police2} pathOptions={blueOptions} radius={30}>
+                    <Popup>เขตมีตำรวจ</Popup>
                 </Circle>
             </MapContainer>
         </>

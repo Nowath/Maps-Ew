@@ -7,12 +7,16 @@ import { Posts } from '@/containers/Posts';
 import { FaPlus } from 'react-icons/fa6';
 import { useModal } from '@/components/modal/action/modal';
 import { AddPosts } from '@/components/modal/ui/AddPosts';
+import { Suspense } from 'react';
+import { CircularProgress } from '@heroui/react';
 
 export default function Page() {
     const AddPost = useModal()
     return (
         <div className='w-full h-screen relative'>
-            <AddPosts isOpen={AddPost.isOpen} onClose={AddPost.closeModal} />
+            <Suspense fallback={<CircularProgress aria-label="Loading..." />}>
+                <AddPosts isOpen={AddPost.isOpen} onClose={AddPost.closeModal} />
+            </Suspense>
             <div className=' fixed bottom-28 right-5 z-50'>
                 <Button onPress={AddPost.openModal} isIconOnly color="success" variant='shadow' radius='full' className=' w-14 h-14'><FaPlus color='white' size={20} /></Button>
             </div>
